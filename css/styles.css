@@ -57,18 +57,6 @@ button {
   letter-spacing: 0.02em;
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  border: 0;
-  padding: 0;
-  white-space: nowrap;
-  clip-path: inset(100%);
-  clip: rect(0, 0, 0, 0);
-  overflow: hidden;
-}
 /* ==============  /COMMON STYLES =========== */
 
 /* =============== Page HEADER STYLES =========== */
@@ -123,7 +111,7 @@ button {
   color: var(--color-on-dark);
 }
 
-.hero-btn-order {
+.hero-btn {
   font-weight: 500;
   line-height: 1.5;
   letter-spacing: 0.04em;
@@ -131,8 +119,8 @@ button {
   background-color: var(--accent-color);
 }
 
-.hero-btn-order:hover,
-.hero-btn-order:focus {
+.hero-btn:hover,
+.hero-btn:focus {
   background-color: var(--accent-color-hover);
 }
 /* ==============  /HERO SECTION STYLES =========== */
